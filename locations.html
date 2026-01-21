@@ -129,6 +129,15 @@
             opacity: 1 !important;
             transform: translateY(0) !important;
         }
+
+        /* Horizontal Scroll Animation for Powerful Alliances */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-scroll {
+            animation: scroll 30s linear infinite;
+        }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
@@ -514,6 +523,48 @@
             </div>
         </div>
     </section>
+    <!-- Powerful Alliances Section -->
+    <section class="bg-white py-16 md:py-24 overflow-hidden">
+        <div class="container mx-auto px-4 text-center mb-12">
+            <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-6">
+                <span class="text-gray-900">Powerful</span> <span class="text-gold">Alliances</span>
+            </h2>
+            <p class="text-lg text-gray-600">
+                We partner with leading organizations to provide you with the best financial solutions.
+            </p>
+        </div>
+        
+        <div class="w-full overflow-hidden relative">
+            <div class="absolute left-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-r from-white to-transparent pointer-events-none"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-l from-white to-transparent pointer-events-none"></div>
+
+            <div class="flex gap-16 animate-scroll w-max px-4 items-center">
+                <!-- SET 1 -->
+                <img src="brand1.png" alt="Partner 1" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand2.png" alt="Partner 2" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand3.png" alt="Partner 3" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand4.png" alt="Partner 4" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand5.png" alt="Partner 5" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand6.png" alt="Partner 6" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand7.png" alt="Partner 7" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand8.png" alt="Partner 8" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand9.png" alt="Partner 9" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand10.png" alt="Partner 10" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+
+                <!-- SET 2 (Duplicate) -->
+                <img src="brand1.png" alt="Partner 1" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand2.png" alt="Partner 2" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand3.png" alt="Partner 3" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand4.png" alt="Partner 4" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand5.png" alt="Partner 5" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand6.png" alt="Partner 6" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand7.png" alt="Partner 7" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand8.png" alt="Partner 8" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand9.png" alt="Partner 9" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="brand10.png" alt="Partner 10" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+            </div>
+        </div>
+    </section>
 
     <!-- Footer -->
      <!-- Footer Section -->
@@ -521,7 +572,7 @@
         <!-- Background Image -->
         <div class="absolute inset-0 z-0">
             <img 
-                src="footer.png" 
+                src="news-letter.png" 
                 alt="Footer background" 
                 class="w-full h-full object-cover"
                 onerror="this.style.display='none'"
