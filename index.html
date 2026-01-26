@@ -89,12 +89,148 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        #hero-container {
+            min-height: max(100vh, 1000px);
+        }
+        
+        /* Custom Mobile Carousel Scrollbar */
+        .mobile-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 0 24px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #B8860B, #D4A84B);
+            border-radius: 10px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, #9A7209, #B8860B);
+        }
+        /* Firefox scrollbar */
+        .mobile-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #B8860B rgba(0, 0, 0, 0.1);
+        }
+
+        /* Custom Mobile Carousel Scrollbar */
+        .mobile-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 0 24px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #B8860B, #D4A84B);
+            border-radius: 10px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, #9A7209, #B8860B);
+        }
+        /* Firefox scrollbar */
+        .mobile-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #B8860B rgba(0, 0, 0, 0.1);
+        }
+
+        /* Custom Mobile Carousel Scrollbar */
+        .mobile-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 0 24px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #B8860B, #D4A84B);
+            border-radius: 10px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, #9A7209, #B8860B);
+        }
+        /* Firefox scrollbar */
+        .mobile-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #B8860B rgba(0, 0, 0, 0.1);
+        }
+
+        /* Custom Mobile Carousel Scrollbar */
+        .mobile-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 0 24px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #B8860B, #D4A84B);
+            border-radius: 10px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, #9A7209, #B8860B);
+        }
+        /* Firefox scrollbar */
+        .mobile-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #B8860B rgba(0, 0, 0, 0.1);
+        }
+
+        /* Custom Mobile Carousel Scrollbar */
+        .mobile-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 0 24px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #B8860B, #D4A84B);
+            border-radius: 10px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, #9A7209, #B8860B);
+        }
+        /* Firefox scrollbar */
+        .mobile-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #B8860B rgba(0, 0, 0, 0.1);
+        }
+
+        /* Custom Mobile Carousel Scrollbar */
+        .mobile-scrollbar::-webkit-scrollbar {
+            height: 6px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 0 24px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #B8860B, #D4A84B);
+            border-radius: 10px;
+        }
+        .mobile-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, #9A7209, #B8860B);
+        }
+        /* Firefox scrollbar */
+        .mobile-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #B8860B rgba(0, 0, 0, 0.1);
+        }
+
         body {
             font-family: 'Inter', sans-serif;
             -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
         }
-        
+            
         /* Custom fade for the image bottom */
         .hero-fade {
             background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.8) 80%, rgba(255,255,255,1) 100%);
@@ -138,7 +274,7 @@
         .parallax-scene {
             position: absolute;
             inset: 0;
-            pointer-events: none;
+            pointer-events: auto;
             z-index: 10;
             opacity: 0;
             transform: translateY(20px);
@@ -390,7 +526,7 @@
             <a href="faq.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
             <a href="contact.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
             
-            <a href="contact.html" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
+            <a href="book-appointment.html" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
                 Book Appointment
             </a>
         </div>
@@ -446,7 +582,7 @@
     </div>
 
     <div class="flex items-center gap-4">
-        <a href="contact.html" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
+<a href="book-appointment.html" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
             Book Appointment
         </a>
 
@@ -457,7 +593,7 @@
 </nav>
 
     <!-- Hero Section -->
-    <main class="relative w-full min-h-screen flex flex-col bg-white overflow-hidden z-30" id="hero-container">
+    <main class="relative w-full min-h-screen flex flex-col bg-white overflow-hidden z-30" id="hero-container" style="min-height: max(100vh, 1100px);">
         
         <!-- Background Image -->
         <div class="absolute inset-0 z-0">
@@ -474,9 +610,9 @@
 
 
         <!-- Desktop Parallax Cards (Visible on Large Screens Only - lg:block) -->
-        <div id="parallax-scene" class="parallax-scene hidden lg:block w-full h-full">
+        <div id="parallax-scene" class="parallax-scene hidden xl:block w-full h-full">
             <!-- 1. Wealth Management -->
-            <div class="glass-card absolute top-[12%] left-[1%] w-[320px] rounded-2xl p-5 flex flex-col justify-between" data-speed="2">
+            <a href="wealth-management.html#wealth" class="glass-card absolute top-[12%] left-[1%] w-[320px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="2">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-gold shadow-inner">
                         <i class="fa-solid fa-chart-line text-sm"></i>
@@ -492,14 +628,14 @@
                     <div class="w-full bg-white/50 rounded-full h-9 flex items-center px-4 text-[10px] text-gray-500 border border-white/40 italic">
                         Ask about wealth strategies...
                     </div>
-                    <a href="wealth-management.html" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
+                    <div class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md">
                         <i class="fa-solid fa-arrow-up"></i>
-                    </a>
+                    </div>
                 </div>
-            </div>
+            </a>
 
             <!-- 2. Insurance Planning -->
-            <div class="glass-card absolute top-[12%] right-[1%] w-[300px] rounded-2xl p-5 flex flex-col justify-between" data-speed="-1.5">
+            <a href="wealth-management.html#insurance" class="glass-card absolute top-[12%] right-[1%] w-[300px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="-1.5">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-blue-50/80 flex items-center justify-center text-blue-600 shadow-inner">
                         <i class="fa-solid fa-shield-halved text-sm"></i>
@@ -515,14 +651,14 @@
                     <div class="w-full bg-white/50 rounded-full h-9 flex items-center px-4 text-[10px] text-gray-500 border border-white/40 italic">
                         Inquire about coverage...
                     </div>
-                    <a href="wealth-management.html" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
+                    <div class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md">
                         <i class="fa-solid fa-arrow-up"></i>
-                    </a>
+                    </div>
                 </div>
-            </div>
+            </a>
 
             <!-- 3. Mortgages -->
-            <div class="glass-card absolute top-[40%] left-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between" data-speed="1.2">
+            <a href="wealth-management.html#mortgages" class="glass-card absolute top-[38%] left-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="1.2">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-orange-50/80 flex items-center justify-center text-orange-600 shadow-inner">
                         <i class="fa-solid fa-house-chimney text-sm"></i>
@@ -538,14 +674,14 @@
                     <div class="w-full bg-white/50 rounded-full h-9 flex items-center px-4 text-[10px] text-gray-500 border border-white/40 italic">
                         Find your best rate...
                     </div>
-                    <a href="wealth-management.html" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
+                    <div class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md">
                         <i class="fa-solid fa-arrow-up"></i>
-                    </a>
+                    </div>
                 </div>
-            </div>
+            </a>
 
             <!-- 4. Financial Consultancy -->
-            <div class="glass-card absolute top-[40%] right-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between" data-speed="-1.0">
+            <a href="wealth-management.html#consultancy" class="glass-card absolute top-[38%] right-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="-1.0">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-purple-50/80 flex items-center justify-center text-purple-600 shadow-inner">
                         <i class="fa-solid fa-briefcase text-sm"></i>
@@ -561,14 +697,14 @@
                     <div class="w-full bg-white/50 rounded-full h-9 flex items-center px-4 text-[10px] text-gray-500 border border-white/40 italic">
                         Book a consultation...
                     </div>
-                    <a href="wealth-management.html" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
+                    <div class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md">
                         <i class="fa-solid fa-arrow-up"></i>
-                    </a>
+                    </div>
                 </div>
-            </div>
+            </a>
 
             <!-- 5. Financial Planning -->
-            <div class="glass-card absolute bottom-[5%] left-[2%] w-[340px] rounded-2xl p-5 flex flex-col justify-between" data-speed="1">
+            <a href="wealth-management.html#planning" class="glass-card absolute bottom-[12%] left-[2%] w-[340px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="1">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-green-50/50 flex items-center justify-center text-green-600 shadow-inner">
                         <i class="fa-solid fa-piggy-bank text-sm"></i>
@@ -584,14 +720,14 @@
                     <div class="w-full bg-white/50 rounded-full h-9 flex items-center px-4 text-[10px] text-gray-500 border border-white/40 italic">
                         Plan your future...
                     </div>
-                    <a href="wealth-management.html" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
+                    <div class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md">
                         <i class="fa-solid fa-arrow-up"></i>
-                    </a>
+                    </div>
                 </div>
-            </div>
+            </a>
 
             <!-- 6. Debt Management -->
-            <div class="glass-card absolute bottom-[5%] right-[2%] w-[310px] rounded-2xl p-5 flex flex-col justify-between" data-speed="-0.8">
+            <div class="glass-card absolute bottom-[12%] right-[2%] w-[310px] rounded-2xl p-5 flex flex-col justify-between" data-speed="-0.8">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-red-50/70 flex items-center justify-center text-red-600 shadow-inner">
                         <i class="fa-solid fa-hand-holding-dollar text-sm"></i>
@@ -629,8 +765,8 @@
         </div>
 
         <!-- Main Content -->
-        <div id="hero-text-container" class="relative z-20 flex-grow flex flex-col justify-end items-center pb-16 md:pb-24 px-4 text-center mt-32 lg:mt-[45vh]">
-            <h1 class="text-[48px] md:text-[72px] leading-none tracking-tight font-bold mb-4 max-w-4xl mx-auto drop-shadow-sm">
+        <div id="hero-text-container" class="relative z-20 flex-grow flex flex-col justify-end items-center pb-16 md:pb-24 xl:pb-[25vh] px-4 text-center mt-32 xl:mt-0">
+            <h1 class="text-[36px] sm:text-[48px] md:text-[60px] xl:text-[72px] leading-none tracking-tight font-bold mb-4 max-w-4xl mx-auto drop-shadow-sm">
                 <span class="text-gray-900">Secure Your Future with</span><br><span class="text-gold">Confidence.</span>
             </h1>
             <p class="text-[16px] md:text-[18px] leading-relaxed text-white md:text-gray-600 mb-8 max-w-2xl mx-auto font-normal drop-shadow-md md:drop-shadow-none">
@@ -644,10 +780,10 @@
         <!-- MOBILE/TABLET INFINITE CAROUSEL (Visible below lg) -->
         <!-- Changed from md:hidden to lg:hidden so it shows on tablets too -->
         <!-- MOBILE SERVICES SECTION (SCROLLABLE WITH PULSING CUES) -->
-        <div class="lg:hidden w-full overflow-hidden mt-8 pb-12 relative" id="mobile-services-section">
+        <div class="xl:hidden w-full overflow-hidden mt-8 pb-12 relative" id="mobile-services-section">
             
             <!-- Manual Scroll Container -->
-            <div class="flex gap-4 overflow-x-auto px-6 py-4 no-scrollbar snap-x snap-mandatory" id="mobile-scroll-container">
+            <div class="flex gap-4 overflow-x-auto px-6 py-4 pb-6 snap-x snap-mandatory mobile-scrollbar" id="mobile-scroll-container">
                 <!-- Card 1 -->
                 <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
                     <div>
