@@ -10,6 +10,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Theme Color for Browser UI (Android Chrome, iOS Safari) -->
+    <meta name="theme-color" content="#DCC498">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-capable" content="yes">
     <title>Calgary Life Insurance & Financial Advisor | Muzaffar Sultan</title>
     <meta name="description" content="Trusted Financial Advisor in Calgary specializing in Life Insurance, Wealth Management, and Mortgage solutions. Secure your future today.">
     <meta name="keywords" content="Life Insurance Calgary, Financial Advisor Canada, Wealth Management, Term Life Insurance, Whole Life Insurance">
@@ -18,8 +22,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:description" content="Empowering families with strategic financial guidance.">
     <meta property="og:image" content="https://muzaffarsultan.ca/images/og-image.jpg">
     <meta property="og:url" content="https://muzaffarsultan.ca">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Muzaffar Sultan Financial Services">
+    <meta property="og:locale" content="en_CA">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@muzaffarsultan">
+    <meta name="twitter:creator" content="@muzaffarsultan">
+    <link rel="canonical" href="https://muzaffarsultan.ca/">
     <link rel="icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/favicon.ico">
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://randomuser.me">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-KHL7SQKH"></script>
     <script>
@@ -30,7 +49,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     <script>
         tailwind.config = {
             darkMode: 'class',
@@ -96,8 +116,105 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        /* Reset default margins and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+            /* Smooth gradient transition at top only - transitions from lighter to brand color */
+            background: linear-gradient(to bottom, #F5F3F0 0%, #E8E0D4 30%, #DCC498 100%);
+            background-color: #DCC498; /* Fallback for older browsers */
+        }
+        
         #hero-container {
             min-height: max(100vh, 1000px);
+        }
+        
+        /* High Quality Image Rendering - Prevent Quality Loss */
+        img {
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+            image-rendering: high-quality;
+            -ms-interpolation-mode: bicubic;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+            will-change: transform;
+            /* Prevent blurring from transforms */
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            /* Force hardware acceleration for better quality */
+            transform: translate3d(0, 0, 0);
+            -webkit-transform: translate3d(0, 0, 0);
+        }
+        
+        /* For photos, use smooth rendering */
+        img[src*=".jpg"], img[src*=".jpeg"], img[src*=".png"], img[src*=".webp"] {
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: auto;
+            -ms-interpolation-mode: bicubic;
+        }
+        
+        .high-quality-image {
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: auto;
+            -ms-interpolation-mode: bicubic;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+            will-change: transform;
+            /* Prevent quality loss from scaling */
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            /* Force high quality rendering */
+            transform: translate3d(0, 0, 0);
+            -webkit-transform: translate3d(0, 0, 0);
+        }
+        
+        #hero-bg {
+            image-rendering: -webkit-optimize-contrast !important;
+            image-rendering: auto !important;
+            -ms-interpolation-mode: bicubic !important;
+            -webkit-backface-visibility: hidden !important;
+            backface-visibility: hidden !important;
+            -webkit-transform: translateZ(0) !important;
+            transform: translateZ(0) !important;
+            will-change: transform !important;
+            /* Prevent quality loss from scaling */
+            -webkit-font-smoothing: antialiased !important;
+            -moz-osx-font-smoothing: grayscale !important;
+            /* Force hardware acceleration */
+            transform: translate3d(0, 0, 0) !important;
+            -webkit-transform: translate3d(0, 0, 0) !important;
+            /* Prevent blur on scale */
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+        
+        /* Mobile blur effect for hero background */
+        @media (max-width: 1023px) {
+            #hero-bg {
+                filter: blur(8px) !important;
+                -webkit-filter: blur(8px) !important;
+                transform: scale(1.1) translate3d(0, 0, 0) !important;
+                -webkit-transform: scale(1.1) translate3d(0, 0, 0) !important;
+            }
+        }
+        
+        /* Prevent quality loss on scaled images */
+        img.scale-105, img[class*="scale"] {
+            image-rendering: -webkit-optimize-contrast !important;
+            image-rendering: auto !important;
+            -ms-interpolation-mode: bicubic !important;
         }
         
         /* Custom Mobile Carousel Scrollbar */
@@ -291,13 +408,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         /* ENHANCED GLASSMORPHISM */
         .glass-card {
             pointer-events: auto;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2));
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.6);
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.3);
-            transition: transform 0.1s ease-out;
+            background: #F5E6D3; /* Light gold background */
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            border: 1px solid rgba(184, 134, 11, 0.2); /* Subtle gold border */
+            box-shadow: none;
+            /* Removed transition: transform to prevent conflict with JS parallax updates */
+            transition: background 0.3s ease;
             will-change: transform;
+            transform-origin: center center;
+            /* CSS variable for scale - allows CSS and JS to work together */
+            --parallax-scale: 1;
+            /* Initial transform to prevent shrink - JS will update this immediately */
+            transform: scale(var(--parallax-scale)) translate3d(0, 0, 0);
+        }
+        
+        /* Hover effects that don't conflict with parallax */
+        .glass-card:hover {
+            background: #F0DDC4; /* Slightly darker gold on hover */
+            box-shadow: none;
         }
         
         /* Chat bubble styling */
@@ -313,7 +442,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         #hero-text-container {
             opacity: 0;
             transform: translateY(20px);
-            transition: opacity 0.8s ease-out 0.2s, transform 0.8s ease-out 0.2s;
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
         }
         
         /* Class to trigger the phase-in */
@@ -368,8 +497,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         /* Updated to handle 1440px x 900px screens properly */
         @media (min-width: 1024px) and (max-width: 1500px) {
             .glass-card[data-speed] {
-                /* Significant scale down to create space - NO !important so JS can override */
-                transform: scale(0.83);
+                /* Use CSS variable for scale - allows JS to combine with translate */
+                --parallax-scale: 0.83;
             }
             
             /* Top cards - Push to corners */
@@ -494,10 +623,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 "@context": "https://schema.org",
 "@type": "FinancialService",
 "name": "Muzaffar Sultan Financial Services",
+"alternateName": "Muzaffar Sultan",
+"description": "Trusted Financial Advisor in Calgary specializing in Life Insurance, Wealth Management, and Mortgage solutions.",
 "image": "https://muzaffarsultan.ca/images/ms-pic.png",
+"logo": "https://muzaffarsultan.ca/images/ms-pic.png",
 "@id": "https://muzaffarsultan.ca",
 "url": "https://muzaffarsultan.ca",
+"sameAs": [
+    "https://eauclairepartners.com/muzaffarsultan/",
+    "https://www.mortgageedge.ca/index.php/agents/muzaffar-sultan"
+],
 "telephone": "+14033991960",
+"email": "muzaffar.sultan@eauclairepartners.com",
 "address": {
     "@type": "PostalAddress",
     "streetAddress": "242 Martinvalley Crescent NE",
@@ -511,6 +648,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "latitude": 51.12,
     "longitude": -113.98
 },
+"areaServed": {
+    "@type": "Country",
+    "name": "Canada"
+},
+"serviceType": [
+    "Life Insurance",
+    "Wealth Management",
+    "Financial Planning",
+    "Mortgage Services",
+    "Debt Management",
+    "Financial Consultancy"
+],
 "priceRange": "$$",
 "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
@@ -523,11 +672,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     ],
     "opens": "09:00",
     "closes": "17:00"
+},
+"aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "50"
 }
 }
 </script>
 </head>
-<body class="bg-white text-gold">
+<body class="text-gold" style="background: linear-gradient(to bottom, #F5F3F0 0%, #E8E0D4 30%, #DCC498 100%); background-color: #DCC498;">
     <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHL7SQKH"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -539,20 +693,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </button>
         
         <div class="flex flex-col items-center gap-6 w-full pb-10">
-            <a href="index.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
-            <a href="about.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
+            <a href="/" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
+            <a href="/about" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
             
             <div class="w-full flex flex-col items-center">
                 <button class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors flex items-center gap-2" onclick="toggleMobileSubmenu('mobile-resources')">
                     Resources <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-resources"></i>
                 </button>
                 <div id="mobile-resources" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="wealth-management.html#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block py-2 hover:text-gold">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block py-2 hover:text-gold">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block py-2 hover:text-gold">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block py-2 hover:text-gold">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
                 </div>
             </div>
 
@@ -561,19 +715,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     Locations <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-locations"></i>
                 </button>
                 <div id="mobile-locations" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="locations.html#calgary" class="block py-2 hover:text-gold">Calgary</a>
-                    <a href="locations.html#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
-                    <a href="locations.html#toronto" class="block py-2 hover:text-gold">Toronto</a>
+                    <a href="/locations#calgary" class="block py-2 hover:text-gold">Calgary</a>
+                    <a href="/locations#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
+                    <a href="/locations#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
+                    <a href="/locations#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
+                    <a href="/locations#toronto" class="block py-2 hover:text-gold">Toronto</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Blog</a>
-            <a href="faq.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
-            <a href="contact.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
+            <a href="/blog" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Blog</a>
+            <a href="/faq" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
+            <a href="/contact" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
             
-            <a href="book-appointment.html" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
+            <a href="/book-appointment" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
                 Book Appointment
             </a>
         </div>
@@ -583,53 +737,53 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- Navigation -->
 <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between px-6 py-3 md:px-8 w-[90%] max-w-[1400px] bg-white/30 backdrop-blur-2xl border border-white/40 shadow-glass rounded-2xl transition-all duration-300 hover:bg-white/40">
     <div class="flex items-center gap-4 shrink-0">
-        <a href="index.html" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
+        <a href="/" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
             <span class="text-base font-bold tracking-normal uppercase leading-none">Muzaffar Sultan</span>
             <span class="text-[9px] font-bold tracking-wider uppercase leading-none mt-0.5">Financial Services</span>
         </a>
     </div>
 
     <div class="hidden xl:flex items-center gap-8 text-[14px] font-medium text-[#4a4a4a]">
-        <a href="index.html" class="text-gold font-bold transition-colors">Home</a>
-        <a href="about.html" class="hover:text-gold transition-colors">About</a>
+        <a href="/" class="text-gold font-bold transition-colors">Home</a>
+        <a href="/about" class="hover:text-gold transition-colors">About</a>
         
         <div class="relative group py-3">
-            <a href="wealth-management.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+            <a href="/wealth-management" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                 Resources
                 <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
             </a>
             <div class="dropdown-content absolute top-full mt-0 left-0 w-64 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                <a href="wealth-management.html#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
-                <a href="wealth-management.html#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
-                <a href="wealth-management.html#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
-                <a href="wealth-management.html#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
-                <a href="wealth-management.html#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
-                <a href="wealth-management.html#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
+                <a href="/wealth-management#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
+                <a href="/wealth-management#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
+                <a href="/wealth-management#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
+                <a href="/wealth-management#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
+                <a href="/wealth-management#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
+                <a href="/wealth-management#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
             </div>
         </div>
 
-        <a href="blog.html" class="hover:text-gold transition-colors">Blog</a>
-        <a href="faq.html" class="hover:text-gold transition-colors">FAQ</a>
+        <a href="/blog" class="hover:text-gold transition-colors">Blog</a>
+        <a href="/faq" class="hover:text-gold transition-colors">FAQ</a>
 
         <div class="relative group py-3">
-            <a href="locations.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+            <a href="/locations" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                 Locations
                 <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
             </a>
             <div class="dropdown-content absolute top-full mt-0 left-0 w-56 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                <a href="locations.html#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
-                <a href="locations.html#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
-                <a href="locations.html#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
-                <a href="locations.html#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
-                <a href="locations.html#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
+                <a href="/locations#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
+                <a href="/locations#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
+                <a href="/locations#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
+                <a href="/locations#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
+                <a href="/locations#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
             </div>
         </div>
 
-        <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+        <a href="/contact" class="hover:text-gold transition-colors">Contact</a>
     </div>
 
     <div class="flex items-center gap-4">
-<a href="book-appointment.html" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
+<a href="/book-appointment" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
             Book Appointment
         </a>
 
@@ -647,9 +801,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <img 
                 src="images/bg-hero.jpg" 
                 alt="Financial planning hero background" 
-                class="w-full h-full object-cover object-center scale-105"
+                class="w-full h-full object-cover object-center scale-105 high-quality-image"
                 id="hero-bg"
-                onerror="this.src='https://images.unsplash.com/photo-1479030160180-b1860951d6ec?q=80&w=2666&auto=format&fit=crop'"
+                loading="eager"
+                decoding="sync"
+                fetchpriority="high"
+                style="image-rendering: -webkit-optimize-contrast !important; image-rendering: auto !important; -ms-interpolation-mode: bicubic !important; transform: translate3d(0, 0, 0) !important; -webkit-transform: translate3d(0, 0, 0) !important;"
+                onerror="this.src='https://images.unsplash.com/photo-1479030160180-b1860951d6ec?q=100&w=2666&auto=format&fit=crop'"
             >
             <div class="absolute inset-0 hero-fade"></div>
         </div>
@@ -659,7 +817,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <!-- Desktop Parallax Cards (Visible on Large Screens Only - lg:block) -->
         <div id="parallax-scene" class="parallax-scene hidden xl:block w-full h-full">
             <!-- 1. Wealth Management -->
-            <a href="wealth-management.html#wealth" class="glass-card absolute top-[12%] left-[1%] w-[320px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="2">
+            <a href="/wealth-management#wealth" class="glass-card absolute top-[12%] left-[1%] w-[320px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="2">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-gold shadow-inner">
                         <i class="fa-solid fa-chart-line text-sm"></i>
@@ -682,7 +840,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
 
             <!-- 2. Insurance Planning -->
-            <a href="wealth-management.html#insurance" class="glass-card absolute top-[12%] right-[1%] w-[300px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="-1.5">
+            <a href="/wealth-management#insurance" class="glass-card absolute top-[12%] right-[1%] w-[300px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="-1.5">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-blue-50/80 flex items-center justify-center text-blue-600 shadow-inner">
                         <i class="fa-solid fa-shield-halved text-sm"></i>
@@ -705,7 +863,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
 
             <!-- 3. Mortgages -->
-            <a href="wealth-management.html#mortgages" class="glass-card absolute top-[38%] left-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="1.2">
+            <a href="/wealth-management#mortgages" class="glass-card absolute top-[38%] left-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="1.2">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-orange-50/80 flex items-center justify-center text-orange-600 shadow-inner">
                         <i class="fa-solid fa-house-chimney text-sm"></i>
@@ -728,7 +886,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
 
             <!-- 4. Financial Consultancy -->
-            <a href="wealth-management.html#consultancy" class="glass-card absolute top-[38%] right-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="-1.0">
+            <a href="/wealth-management#consultancy" class="glass-card absolute top-[38%] right-[4%] w-[310px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="-1.0">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-purple-50/80 flex items-center justify-center text-purple-600 shadow-inner">
                         <i class="fa-solid fa-briefcase text-sm"></i>
@@ -751,7 +909,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
 
             <!-- 5. Financial Planning -->
-            <a href="wealth-management.html#planning" class="glass-card absolute bottom-[12%] left-[2%] w-[340px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="1">
+            <a href="/wealth-management#planning" class="glass-card absolute bottom-[12%] left-[2%] w-[340px] rounded-2xl p-5 flex flex-col justify-between cursor-pointer hover:scale-[1.02] transition-transform" data-speed="1">
                 <div class="flex items-center gap-3 mb-3 border-b border-white/20 pb-2">
                     <div class="w-8 h-8 rounded-full bg-green-50/50 flex items-center justify-center text-green-600 shadow-inner">
                         <i class="fa-solid fa-piggy-bank text-sm"></i>
@@ -790,7 +948,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="w-full bg-white/50 rounded-full h-9 flex items-center px-4 text-[10px] text-gray-500 border border-white/40 italic">
                         Discuss debt solutions...
                     </div>
-                    <a href="wealth-management.html" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
+                    <a href="/wealth-management" class="absolute right-1 top-1 w-7 h-7 bg-gold rounded-full flex items-center justify-center text-white text-[10px] shadow-md cursor-pointer hover:scale-105 transition-transform">
                         <i class="fa-solid fa-arrow-up"></i>
                     </a>
                 </div>
@@ -820,7 +978,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p class="text-[16px] md:text-[18px] leading-relaxed text-white md:text-gray-600 mb-8 max-w-2xl mx-auto font-normal drop-shadow-md md:drop-shadow-none">
                 Comprehensive wealth management and insurance solutions tailored to your unique life goals.
             </p>
-            <a href="book-appointment.html" class="btn-standard px-10 py-4 rounded-full text-[15px] font-bold shadow-glass-gold">
+            <a href="/book-appointment" class="btn-standard px-10 py-4 rounded-full text-[15px] font-bold shadow-glass-gold">
                 <span class="relative z-10">Get started with a free consultation</span>
             </a>
         </div>
@@ -833,7 +991,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <!-- Manual Scroll Container -->
             <div class="flex gap-4 overflow-x-auto px-6 py-4 pb-6 snap-x snap-mandatory mobile-scrollbar" id="mobile-scroll-container">
                 <!-- Card 1 -->
-                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
+                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between shrink-0 snap-center">
                     <div>
                         <div class="flex items-center gap-3 mb-4 border-b border-gray-200/50 pb-3">
                             <div class="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center text-gold shadow-sm"><i class="fa-solid fa-chart-line text-lg"></i></div>
@@ -841,10 +999,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <p class="text-sm text-gray-700 leading-relaxed">Grow, protect, and preserve your wealth with personalized investment strategies.</p>
                     </div>
-                    <a href="wealth-management.html#wealth" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="/wealth-management#wealth" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <!-- Card 2 -->
-                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
+                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between shrink-0 snap-center">
                     <div>
                         <div class="flex items-center gap-3 mb-4 border-b border-gray-200/50 pb-3">
                             <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 shadow-sm"><i class="fa-solid fa-shield-halved text-lg"></i></div>
@@ -852,10 +1010,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <p class="text-sm text-gray-700 leading-relaxed">Protect your income and assets with customized life and business insurance strategies.</p>
                     </div>
-                    <a href="wealth-management.html#insurance" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="/wealth-management#insurance" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <!-- Card 3 -->
-                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
+                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between shrink-0 snap-center">
                     <div>
                         <div class="flex items-center gap-3 mb-4 border-b border-gray-200/50 pb-3">
                             <div class="w-10 h-10 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 shadow-sm"><i class="fa-solid fa-house-chimney text-lg"></i></div>
@@ -863,10 +1021,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <p class="text-sm text-gray-700 leading-relaxed">Secure the right mortgage with expert guidance on rates and approval odds.</p>
                     </div>
-                    <a href="wealth-management.html#mortgages" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="/wealth-management#mortgages" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <!-- Card 4 -->
-                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
+                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between shrink-0 snap-center">
                     <div>
                         <div class="flex items-center gap-3 mb-4 border-b border-gray-200/50 pb-3">
                             <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 shadow-sm"><i class="fa-solid fa-briefcase text-lg"></i></div>
@@ -874,10 +1032,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <p class="text-sm text-gray-700 leading-relaxed">Strategic guidance on wealth building, cash flow, and business finances.</p>
                     </div>
-                    <a href="wealth-management.html#consultancy" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="/wealth-management#consultancy" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <!-- Card 5 -->
-                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
+                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between shrink-0 snap-center">
                     <div>
                         <div class="flex items-center gap-3 mb-4 border-b border-gray-200/50 pb-3">
                             <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 shadow-sm"><i class="fa-solid fa-piggy-bank text-lg"></i></div>
@@ -885,10 +1043,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <p class="text-sm text-gray-700 leading-relaxed">Comprehensive planning for retirement, tax reduction, and long-term security.</p>
                     </div>
-                    <a href="wealth-management.html#planning" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="/wealth-management#planning" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 <!-- Card 6 -->
-                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between border border-white/60 bg-gradient-to-br from-white/80 to-white/40 backdrop-blur-xl shadow-strong-pop shrink-0 snap-center">
+                <div class="glass-card min-w-[280px] w-[85vw] max-w-[320px] rounded-2xl p-6 flex flex-col justify-between shrink-0 snap-center">
                     <div>
                         <div class="flex items-center gap-3 mb-4 border-b border-gray-200/50 pb-3">
                             <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center text-red-600 shadow-sm"><i class="fa-solid fa-hand-holding-dollar text-lg"></i></div>
@@ -896,7 +1054,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <p class="text-sm text-gray-700 leading-relaxed">Strategies to reduce high-interest debt and improve monthly cash flow.</p>
                     </div>
-                    <a href="wealth-management.html#debt" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="/wealth-management#debt" class="btn-standard w-full py-3 rounded-full text-sm font-bold text-center flex items-center justify-center gap-2 mt-4">Learn more <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
@@ -929,7 +1087,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
 
                     <div class="z-20 text-center w-full px-4">
-                        <a href="blog.html" class="btn-standard inline-block px-8 py-4 rounded-full text-lg font-bold shadow-lg">
+                        <a href="/blog" class="btn-standard inline-block px-8 py-4 rounded-full text-lg font-bold shadow-lg">
                             Read the guide now
                         </a>
                     </div>
@@ -1038,7 +1196,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-lg shadow-gray-100/50">
                             <p class="text-gray-700 mb-6">"Their investment strategies have consistently outperformed the market while keeping our risk profile in check."</p>
                             <div class="flex items-center gap-3">
-                                <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover">
+                                <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover" loading="lazy" decoding="async">
                                 <div>
                                     <div class="font-semibold text-gray-900">Jessica Liu</div>
                                     <div class="text-sm text-gray-500">Investor</div>
@@ -1048,7 +1206,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-lg shadow-gray-100/50">
                             <p class="text-gray-700 mb-6">"I finally feel in control of my debt. The structured plan they created is easy to follow and effective."</p>
                             <div class="flex items-center gap-3">
-                                <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover">
+                                <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover" loading="lazy" decoding="async">
                                 <div>
                                     <div class="font-semibold text-gray-900">Robert Baker</div>
                                     <div class="text-sm text-gray-500">Teacher</div>
@@ -1068,7 +1226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-lg shadow-gray-100/50">
                             <p class="text-gray-700 mb-6">"Their investment strategies have consistently outperformed the market while keeping our risk profile in check."</p>
                             <div class="flex items-center gap-3">
-                                <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover">
+                                <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover" loading="lazy" decoding="async">
                                 <div>
                                     <div class="font-semibold text-gray-900">Jessica Liu</div>
                                     <div class="text-sm text-gray-500">Investor</div>
@@ -1078,7 +1236,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-lg shadow-gray-100/50">
                             <p class="text-gray-700 mb-6">"I finally feel in control of my debt. The structured plan they created is easy to follow and effective."</p>
                             <div class="flex items-center gap-3">
-                                <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover">
+                                <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover" loading="lazy" decoding="async">
                                 <div>
                                     <div class="font-semibold text-gray-900">Robert Baker</div>
                                     <div class="text-sm text-gray-500">Teacher</div>
@@ -1093,7 +1251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-lg shadow-gray-100/50">
                             <p class="text-gray-700 mb-6">"Exceptional service for our family trust. They handle complex details with ease and transparency."</p>
                             <div class="flex items-center gap-3">
-                                <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover">
+                                <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover" loading="lazy" decoding="async">
                                 <div>
                                     <div class="font-semibold text-gray-900">Amanda Foster</div>
                                     <div class="text-sm text-gray-500">Trustee</div>
@@ -1123,7 +1281,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="p-8 rounded-3xl border border-gray-100 bg-white shadow-lg shadow-gray-100/50">
                             <p class="text-gray-700 mb-6">"Exceptional service for our family trust. They handle complex details with ease and transparency."</p>
                             <div class="flex items-center gap-3">
-                                <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover">
+                                <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Client" class="h-10 w-10 rounded-full object-cover" loading="lazy" decoding="async">
                                 <div>
                                     <div class="font-semibold text-gray-900">Amanda Foster</div>
                                     <div class="text-sm text-gray-500">Trustee</div>
@@ -1164,8 +1322,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <img 
                 src="images/news-letter.png" 
                 alt="Newsletter background" 
-                class="w-full h-full object-cover"
-                onerror="this.src='https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=2574&auto=format&fit=crop'"
+                class="w-full h-full object-cover high-quality-image"
+                loading="lazy"
+                decoding="async"
+                decoding="sync"
+                style="image-rendering: -webkit-optimize-contrast !important; image-rendering: auto !important; -ms-interpolation-mode: bicubic !important;"
+                onerror="this.src='https://images.unsplash.com/photo-1557804506-669a67965ba0?q=100&w=2574&auto=format&fit=crop'"
             >
             <!-- Overlay for readability -->
             <div class="absolute inset-0 bg-white/25"></div>
@@ -1214,28 +1376,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div class="flex gap-16 animate-scroll w-max px-4 items-center">
                 <!-- SET 1 -->
-                <img src="images/brand1.png" alt="Partner 1" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand2.png" alt="Partner 2" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand3.png" alt="Partner 3" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand4.png" alt="Partner 4" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand5.png" alt="Partner 5" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand6.png" alt="Partner 6" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand7.png" alt="Partner 7" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand8.png" alt="Partner 8" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand9.png" alt="Partner 9" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand10.png" alt="Partner 10" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="images/brand1.png" alt="Partner 1" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand2.png" alt="Partner 2" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand3.png" alt="Partner 3" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand4.png" alt="Partner 4" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand5.png" alt="Partner 5" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand6.png" alt="Partner 6" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand7.png" alt="Partner 7" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand8.png" alt="Partner 8" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand9.png" alt="Partner 9" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand10.png" alt="Partner 10" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
 
                 <!-- SET 2 (Duplicate) -->
-                <img src="images/brand1.png" alt="Partner 1" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand2.png" alt="Partner 2" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand3.png" alt="Partner 3" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand4.png" alt="Partner 4" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand5.png" alt="Partner 5" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand6.png" alt="Partner 6" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand7.png" alt="Partner 7" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand8.png" alt="Partner 8" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand9.png" alt="Partner 9" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
-                <img src="images/brand10.png" alt="Partner 10" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" onerror="this.style.display='none'">
+                <img src="images/brand1.png" alt="Partner 1" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand2.png" alt="Partner 2" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand3.png" alt="Partner 3" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand4.png" alt="Partner 4" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand5.png" alt="Partner 5" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand6.png" alt="Partner 6" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand7.png" alt="Partner 7" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand8.png" alt="Partner 8" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand9.png" alt="Partner 9" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
+                <img src="images/brand10.png" alt="Partner 10" class="h-12 object-contain grayscale hover:grayscale-0 transition-all" loading="lazy" decoding="async" onerror="this.style.display='none'">
             </div>
         </div>
     </section>
@@ -1247,7 +1409,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <img 
                 src="images/news-letter.png" 
                 alt="Footer background" 
-                class="w-full h-full object-cover"
+                class="w-full h-full object-cover high-quality-image"
+                loading="lazy"
+                decoding="async"
+                style="image-rendering: -webkit-optimize-contrast !important; image-rendering: auto !important; -ms-interpolation-mode: bicubic !important;"
                 onerror="this.style.display='none'"
             >
         </div>
@@ -1286,13 +1451,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     
                     <!-- Social Media -->
                     <div class="flex gap-4">
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.facebook.com/MuzaffarSFinancial" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Facebook">
                             <i class="fab fa-facebook"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.linkedin.com/company/muzaffar-sultan-eau-claire-partners/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.instagram.com/muzaffarseauclairepartner/" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </div>
@@ -1302,13 +1467,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div>
                     <h3 class="text-xl font-bold mb-6 text-gold">Links</h3>
                     <ul class="space-y-3">
-                        <li><a href="index.html" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
-                        <li><a href="about.html" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
-                        <li><a href="wealth-management.html" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
-                        <li><a href="faq.html" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
-                        <li><a href="locations.html" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
-                        <li><a href="blog.html" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
-                        <li><a href="contact.html" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
+                        <li><a href="/" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="/about" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
+                        <li><a href="/wealth-management" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="/faq" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
+                        <li><a href="/locations" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
+                        <li><a href="/blog" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
+                        <li><a href="/contact" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
                     </ul>
                 </div>
 
@@ -1326,7 +1491,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </li>    
                         <li class="flex items-center gap-3">
                             <i class="fas fa-envelope text-gold"></i>
-                            <a href="mailto:contact@muzaffarsultan.com" class="text-gray-100 hover:text-gold transition-colors text-sm">contact@muzaffarsultan.com</a>
+                            <a href="mailto:muzaffar.sultan@eauclairepartners.com" class="text-gray-100 hover:text-gold transition-colors text-sm">muzaffar.sultan@eauclairepartners.com</a>
                         </li>
                     </ul>
                 </div>
@@ -1338,7 +1503,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p class="text-sm text-gray-300">
                     Copyright © 2025 Muzaffar Sultan. Powered By <a href="https://ronaldwopara.github.io/empower-agency/" target="_blank" class="text-gold hover:underline">Empower New Ideas</a>
                 </p>
-                <a href="privacy-policy.html" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
+                <a href="/privacy-policy" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
             </div>
         </div>
     </footer>
@@ -1446,29 +1611,219 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         window.addEventListener('resize', updateScrollAnimation);
 
         // ============================================
-        // OTHER EXISTING SCRIPTS
+        // SMOOTH PARALLAX SYSTEM - JITTER-FREE
         // ============================================
         
-        document.addEventListener('mousemove', (e) => {
-            const cards = document.querySelectorAll('.glass-card');
-            const bg = document.getElementById('hero-bg');
+        // Cache elements and configuration
+        let parallaxCards = [];
+        let heroBg = null;
+        let windowWidth = window.innerWidth;
+        let windowHeight = window.innerHeight;
+        let isTabletSize = false;
+        
+        // Mouse position tracking with smooth interpolation
+        let targetMouseX = 0;
+        let targetMouseY = 0;
+        let currentMouseX = 0;
+        let currentMouseY = 0;
+        const interpolationFactor = 0.15; // Smooth interpolation (lower = smoother but slower)
+        
+        // RAF state
+        let rafId = null;
+        let isParallaxActive = false;
+        
+        // Initialize parallax system
+        function initParallax() {
+            // Cache card elements with their speeds
+            parallaxCards = Array.from(document.querySelectorAll('.glass-card[data-speed]')).map(card => ({
+                element: card,
+                speed: parseFloat(card.getAttribute('data-speed')) || 1
+            }));
             
-            if (window.innerWidth < 1024) return;
-
-            const x = (window.innerWidth - e.pageX * 2) / 100;
-            const y = (window.innerHeight - e.pageY * 2) / 100;
-
-            cards.forEach(card => {
-                const speed = card.getAttribute('data-speed') || 1;
-                // For devices 1024-1500px, amplify parallax movement for obvious effect
-                const isTablet = window.innerWidth >= 1024 && window.innerWidth <= 1500;
-                const baseScale = isTablet ? 0.8 : 1;
-                const speedMultiplier = isTablet ? 1.5 : 1; // 50% more movement on tablet screens
-                card.style.transform = `scale(${baseScale}) translateX(${x * speed * speedMultiplier}px) translateY(${y * speed * speedMultiplier}px)`;
+            heroBg = document.getElementById('hero-bg');
+            
+            // Update window dimensions
+            updateWindowDimensions();
+            
+            // Check if parallax should be active
+            isParallaxActive = windowWidth >= 1024;
+            
+            // Always apply initial scale immediately to prevent shrink effect
+            // This ensures cards start at correct size before becoming visible
+            if (parallaxCards.length > 0) {
+                parallaxCards.forEach(({ element }) => {
+                    const scale = getComputedStyle(element).getPropertyValue('--parallax-scale').trim() || '1';
+                    element.style.transform = `scale(${scale}) translate3d(0, 0, 0)`;
+                });
+            }
+            
+            // Reset background transform
+            if (heroBg) {
+                heroBg.style.transform = 'scale(1.05) translate3d(0, 0, 0)';
+            }
+        }
+        
+        // Update cached window dimensions
+        function updateWindowDimensions() {
+            windowWidth = window.innerWidth;
+            windowHeight = window.innerHeight;
+            isTabletSize = windowWidth >= 1024 && windowWidth <= 1500;
+        }
+        
+        // Reset parallax transforms
+        function resetParallax() {
+            parallaxCards.forEach(({ element }) => {
+                const scale = getComputedStyle(element).getPropertyValue('--parallax-scale').trim() || '1';
+                element.style.transform = `scale(${scale}) translate3d(0, 0, 0)`;
+            });
+            
+            if (heroBg) {
+                heroBg.style.transform = 'scale(1.05) translate3d(0, 0, 0)';
+            }
+            
+            currentMouseX = 0;
+            currentMouseY = 0;
+            targetMouseX = 0;
+            targetMouseY = 0;
+        }
+        
+        // Smooth interpolation function (easing)
+        function lerp(start, end, factor) {
+            return start + (end - start) * factor;
+        }
+        
+        // Update parallax transforms using RAF
+        function updateParallax() {
+            if (!isParallaxActive || parallaxCards.length === 0) {
+                rafId = null;
+                return;
+            }
+            
+            // Smooth interpolation of mouse position
+            currentMouseX = lerp(currentMouseX, targetMouseX, interpolationFactor);
+            currentMouseY = lerp(currentMouseY, targetMouseY, interpolationFactor);
+            
+            // Calculate parallax offsets
+            const x = currentMouseX;
+            const y = currentMouseY;
+            
+            // Speed multiplier for tablet screens
+            const speedMultiplier = isTabletSize ? 1.5 : 1;
+            
+            // Update each card
+            parallaxCards.forEach(({ element, speed }) => {
+                // Get scale from CSS variable (set by media query or default)
+                const scale = getComputedStyle(element).getPropertyValue('--parallax-scale').trim() || '1';
+                
+                // Calculate translate values
+                const translateX = x * speed * speedMultiplier;
+                const translateY = y * speed * speedMultiplier;
+                
+                // Apply transform using translate3d for hardware acceleration
+                // Scale comes from CSS variable, translate from JS
+                element.style.transform = `scale(${scale}) translate3d(${translateX}px, ${translateY}px, 0)`;
             });
 
-            if(bg) {
-                bg.style.transform = `scale(1.05) translateX(${x * -0.1}px) translateY(${y * -0.1}px)`;
+            // Update background image
+            if (heroBg) {
+                const bgTranslateX = x * -0.1;
+                const bgTranslateY = y * -0.1;
+                heroBg.style.transform = `scale(1.05) translate3d(${bgTranslateX}px, ${bgTranslateY}px, 0)`;
+            }
+            
+            // Continue animation loop
+            rafId = requestAnimationFrame(updateParallax);
+        }
+        
+        // Mouse move handler - only updates target position
+        function handleMouseMove(e) {
+            if (windowWidth < 1024) {
+                if (isParallaxActive) {
+                    isParallaxActive = false;
+                    resetParallax();
+                    if (rafId) {
+                        cancelAnimationFrame(rafId);
+                        rafId = null;
+                    }
+                }
+                return;
+            }
+            
+            // Activate parallax if it was inactive
+            if (!isParallaxActive) {
+                isParallaxActive = true;
+            }
+            
+            // Calculate target mouse position (normalized to center)
+            targetMouseX = (windowWidth - e.pageX * 2) / 100;
+            targetMouseY = (windowHeight - e.pageY * 2) / 100;
+            
+            // Start RAF loop if not already running
+            if (!rafId) {
+                rafId = requestAnimationFrame(updateParallax);
+            }
+        }
+        
+        // Debounced resize handler
+        let resizeTimeout;
+        function handleResize() {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(() => {
+                updateWindowDimensions();
+                
+                // Check if parallax should be active
+                const shouldBeActive = windowWidth >= 1024;
+                
+                if (shouldBeActive !== isParallaxActive) {
+                    isParallaxActive = shouldBeActive;
+                    
+                    if (!isParallaxActive) {
+                        resetParallax();
+                        if (rafId) {
+                            cancelAnimationFrame(rafId);
+                            rafId = null;
+                        }
+                    } else {
+                        // Reinitialize if becoming active
+                        initParallax();
+                    }
+                }
+            }, 150);
+        }
+        
+        // Initialize immediately when DOM is ready (before cards become visible)
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => {
+                initParallax();
+                // Apply initial scale immediately to prevent shrink effect
+                if (isParallaxActive) {
+                    resetParallax();
+                }
+            });
+        } else {
+            // DOM already loaded
+            initParallax();
+            if (isParallaxActive) {
+                resetParallax();
+            }
+        }
+        
+        // Also initialize on load to ensure everything is set up
+        window.addEventListener('load', () => {
+            initParallax();
+            if (isParallaxActive) {
+                resetParallax();
+            }
+        });
+        
+        // Event listeners
+        document.addEventListener('mousemove', handleMouseMove, { passive: true });
+        window.addEventListener('resize', handleResize, { passive: true });
+        
+        // Cleanup on page unload
+        window.addEventListener('beforeunload', () => {
+            if (rafId) {
+                cancelAnimationFrame(rafId);
             }
         });
 
@@ -1502,17 +1857,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             }
         }
 
-        window.addEventListener('load', () => {
+        // Trigger fade-in immediately when DOM is ready (don't wait for all resources)
+        function triggerFadeIn() {
             const parallaxScene = document.getElementById('parallax-scene');
             const heroTextContainer = document.getElementById('hero-text-container');
 
-            setTimeout(() => {
-                parallaxScene.classList.add('phase-in-active');
-                heroTextContainer.classList.add('phase-in-active');
-            }, 300); 
+            if (parallaxScene) parallaxScene.classList.add('phase-in-active');
+            if (heroTextContainer) heroTextContainer.classList.add('phase-in-active');
             
             updateScrollAnimation();
-        });
+        }
+        
+        // Trigger immediately if DOM is already loaded, otherwise wait for DOMContentLoaded
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', triggerFadeIn);
+        } else {
+            // DOM already loaded, trigger immediately
+            triggerFadeIn();
+        }
         // ============================================
 // MOBILE SERVICES PULSE LOGIC
 // ============================================

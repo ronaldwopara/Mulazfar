@@ -1,0 +1,74 @@
+# Test if .htaccess is being read - add this to see if it works
+# If you see "HTACCESS WORKS" in browser, .htaccess is being processed
+# Remove this after testing
+
+# Enable URL Rewriting
+RewriteEngine On
+RewriteBase /
+
+# IMPORTANT: Test if mod_rewrite is working
+# Try accessing: yoursite.com/test-rewrite
+# If you see "Rewrite works!" then mod_rewrite is enabled
+RewriteRule ^test-rewrite$ - [E=TEST:rewrite_works]
+Header set X-Rewrite-Test "mod_rewrite_is_working" env=TEST
+
+# Redirect .html URLs to clean URLs (301 Permanent Redirect)
+RewriteCond %{THE_REQUEST} \s/+([^.\s?]+)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Redirect index.html to root
+RewriteCond %{THE_REQUEST} \s+/index\.html[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+
+# Rewrite clean URLs to .html files
+# Explicit rules for main pages
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^life-insurance$ life_insurance.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^blog$ blog.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^about$ about.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^contact$ contact.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^faq$ faq.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^book-appointment$ book-appointment.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^wealth-management$ wealth-management.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^locations$ locations.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^privacy-policy$ privacy-policy.html [L]
+
+# Fallback for blog posts
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+# Set index
+DirectoryIndex index.html
+
+# Prevent directory listing
+Options -Indexes
+
+# Error page
+ErrorDocument 404 /404.html

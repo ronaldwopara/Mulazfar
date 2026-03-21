@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Theme Color for Browser UI (Android Chrome, iOS Safari) -->
+    <meta name="theme-color" content="#DCC498">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-capable" content="yes">
     <title>FAQ - Muzaffar Sultan</title>
     <meta name="description" content="Frequently asked questions about financial planning and services with Muzaffar Sultan.">
     <meta name="keywords" content="FAQ, financial planning, questions, Canada">
@@ -13,6 +17,7 @@
     <meta property="og:url" content="https://muzaffarsultan.ca/faq.html">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="images/favicon.ico">
+    <link rel="canonical" href="https://muzaffarsultan.ca/faq">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
     <script>
@@ -46,6 +51,21 @@
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        /* Reset default margins and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #DCC498; /* Light gold/beige to match brand, prevents white flash */
+        }
+        
         body { 
             font-family: 'Inter', sans-serif; 
             -webkit-font-smoothing: antialiased; 
@@ -54,6 +74,18 @@
         }
         
         .hero-fade { background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.8) 80%, rgba(255,255,255,1) 100%); }
+        
+        /* Gradient transition overlay for hero section only */
+        .hero-gradient-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(to bottom, #F5F3F0 0%, #E8E0D4 30%, rgba(255, 255, 255, 0) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
         
         /* Navigation Styles */
         .group { display: inline-block; }
@@ -129,20 +161,20 @@
         </button>
         
         <div class="flex flex-col items-center gap-6 w-full pb-10">
-            <a href="index.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
-            <a href="about.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
+            <a href="/" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
+            <a href="/about" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
             
             <div class="w-full flex flex-col items-center">
                 <button class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors flex items-center gap-2" onclick="toggleMobileSubmenu('mobile-resources')">
                     Resources <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-resources"></i>
                 </button>
                 <div id="mobile-resources" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="wealth-management.html#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block py-2 hover:text-gold">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block py-2 hover:text-gold">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block py-2 hover:text-gold">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block py-2 hover:text-gold">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
                 </div>
             </div>
 
@@ -151,19 +183,19 @@
                     Locations <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-locations"></i>
                 </button>
                 <div id="mobile-locations" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="locations.html#calgary" class="block py-2 hover:text-gold">Calgary</a>
-                    <a href="locations.html#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
-                    <a href="locations.html#toronto" class="block py-2 hover:text-gold">Toronto</a>
+                    <a href="/locations#calgary" class="block py-2 hover:text-gold">Calgary</a>
+                    <a href="/locations#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
+                    <a href="/locations#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
+                    <a href="/locations#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
+                    <a href="/locations#toronto" class="block py-2 hover:text-gold">Toronto</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Blog</a>
-            <a href="faq.html" class="text-2xl font-medium text-gold transition-colors">FAQ</a>
-            <a href="contact.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
+            <a href="/blog" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Blog</a>
+            <a href="/faq" class="text-2xl font-medium text-gold transition-colors">FAQ</a>
+            <a href="/contact" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
             
-            <a href="book-appointment.html" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
+            <a href="/book-appointment" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
                 Book Appointment
             </a>
         </div>
@@ -172,53 +204,53 @@
     <!-- Navigation -->
     <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between px-6 py-3 md:px-8 w-[90%] max-w-[1400px] bg-white/30 backdrop-blur-2xl border border-white/40 shadow-glass rounded-2xl transition-all duration-300 hover:bg-white/40">
         <div class="flex items-center gap-4 shrink-0">
-            <a href="index.html" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
+            <a href="/" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
                 <span class="text-base font-bold tracking-normal uppercase leading-none">Muzaffar Sultan</span>
                 <span class="text-[9px] font-bold tracking-wider uppercase leading-none mt-0.5">Financial Services</span>
             </a>
         </div>
 
         <div class="hidden xl:flex items-center gap-8 text-[14px] font-medium text-[#4a4a4a]">
-            <a href="index.html" class="hover:text-gold transition-colors">Home</a>
-            <a href="about.html" class="hover:text-gold transition-colors">About</a>
+            <a href="/" class="hover:text-gold transition-colors">Home</a>
+            <a href="/about" class="hover:text-gold transition-colors">About</a>
             
             <div class="relative group py-3">
-                <a href="wealth-management.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+                <a href="/wealth-management" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                     Resources
                     <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
                 </a>
                 <div class="dropdown-content absolute top-full mt-0 left-0 w-64 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                    <a href="wealth-management.html#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="hover:text-gold transition-colors">Blog</a>
-            <a href="faq.html" class="text-gold font-bold transition-colors">FAQ</a>
+            <a href="/blog" class="hover:text-gold transition-colors">Blog</a>
+            <a href="/faq" class="text-gold font-bold transition-colors">FAQ</a>
 
             <div class="relative group py-3">
-                <a href="locations.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+                <a href="/locations" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                     Locations
                     <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
                 </a>
                 <div class="dropdown-content absolute top-full mt-0 left-0 w-56 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                    <a href="locations.html#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
-                    <a href="locations.html#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
-                    <a href="locations.html#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
+                    <a href="/locations#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
+                    <a href="/locations#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
+                    <a href="/locations#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
+                    <a href="/locations#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
+                    <a href="/locations#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
                 </div>
             </div>
 
-            <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+            <a href="/contact" class="hover:text-gold transition-colors">Contact</a>
         </div>
 
         <div class="flex items-center gap-4">
-            <a href="book-appointment.html" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
+            <a href="/book-appointment" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
                 Book Appointment
             </a>
 
@@ -233,6 +265,7 @@
         <div class="absolute inset-0 z-0">
             <img src="images/bg-hero.jpg" class="w-full h-full object-cover" alt="FAQ page hero background" onerror="this.src='https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2670&auto=format&fit=crop'">
             <div class="absolute inset-0 bg-white/20 backdrop-blur-[2px]"></div>
+            <div class="hero-gradient-overlay"></div>
             <div class="absolute inset-0 hero-fade"></div>
         </div>
         <div id="faq-hero-content" class="relative z-20 text-center max-w-4xl px-4 mt-16">
@@ -465,13 +498,13 @@
                     
                     <!-- Social Media -->
                     <div class="flex gap-4">
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.facebook.com/MuzaffarSFinancial" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Facebook">
                             <i class="fab fa-facebook"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.linkedin.com/company/muzaffar-sultan-eau-claire-partners/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.instagram.com/muzaffarseauclairepartner/" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </div>
@@ -481,13 +514,13 @@
                 <div>
                     <h3 class="text-xl font-bold mb-6 text-gold">Links</h3>
                     <ul class="space-y-3">
-                        <li><a href="index.html" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
-                        <li><a href="about.html" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
-                        <li><a href="wealth-management.html" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
-                        <li><a href="faq.html" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
-                        <li><a href="locations.html" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
-                        <li><a href="blog.html" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
-                        <li><a href="contact.html" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
+                        <li><a href="/" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="/about" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
+                        <li><a href="/wealth-management" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="/faq" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
+                        <li><a href="/locations" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
+                        <li><a href="/blog" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
+                        <li><a href="/contact" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
                     </ul>
                 </div>
 
@@ -505,7 +538,7 @@
                         </li>    
                         <li class="flex items-center gap-3">
                             <i class="fas fa-envelope text-gold"></i>
-                            <a href="mailto:contact@muzaffarsultan.com" class="text-gray-100 hover:text-gold transition-colors text-sm">contact@muzaffarsultan.com</a>
+                            <a href="mailto:muzaffar.sultan@eauclairepartners.com" class="text-gray-100 hover:text-gold transition-colors text-sm">muzaffar.sultan@eauclairepartners.com</a>
                         </li>
                     </ul>
                 </div>
@@ -517,7 +550,7 @@
                 <p class="text-sm text-gray-300">
                     Copyright © 2025 Muzaffar Sultan. Powered By <a href="https://ronaldwopara.github.io/empower-agency/" target="_blank" class="text-gold hover:underline">Empower New Ideas</a>
                 </p>
-                <a href="privacy-policy.html" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
+                <a href="/privacy-policy" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
             </div>
         </div>
     </footer>

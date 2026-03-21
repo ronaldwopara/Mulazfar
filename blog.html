@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Theme Color for Browser UI (Android Chrome, iOS Safari) -->
+    <meta name="theme-color" content="#DCC498">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-capable" content="yes">
     <title>Insights - Muzaffar Sultan</title>
     <meta name="description" content="Stay informed with the latest financial insights, market trends, and expert advice from Muzaffar Sultan.">
     <meta name="keywords" content="financial blog, market trends, financial advice, Canada">
@@ -13,6 +17,7 @@
     <meta property="og:url" content="https://muzaffarsultan.ca/blog.html">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="images/favicon.ico">
+    <link rel="canonical" href="https://muzaffarsultan.ca/blog">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
     <script>
@@ -44,6 +49,21 @@
     <!-- Reverted to Inter Font Only -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        /* Reset default margins and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #DCC498; /* Light gold/beige to match brand, prevents white flash */
+        }
+        
         body { 
             font-family: 'Inter', sans-serif; 
             -webkit-font-smoothing: antialiased; 
@@ -52,6 +72,18 @@
         }
         
         .hero-fade { background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.8) 80%, rgba(255,255,255,1) 100%); }
+        
+        /* Gradient transition overlay for hero section only */
+        .hero-gradient-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(to bottom, #F5F3F0 0%, #E8E0D4 30%, rgba(255, 255, 255, 0) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
         
         /* Navigation & Mobile Menu Styles (Updated to match Home Page) */
         .group {
@@ -128,20 +160,20 @@
         </button>
         
         <div class="flex flex-col items-center gap-6 w-full pb-10">
-            <a href="index.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
-            <a href="about.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
+            <a href="/" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
+            <a href="/about" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
             
             <div class="w-full flex flex-col items-center">
                 <button class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors flex items-center gap-2" onclick="toggleMobileSubmenu('mobile-resources')">
                     Resources <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-resources"></i>
                 </button>
                 <div id="mobile-resources" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="wealth-management.html#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block py-2 hover:text-gold">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block py-2 hover:text-gold">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block py-2 hover:text-gold">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block py-2 hover:text-gold">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
                 </div>
             </div>
 
@@ -150,19 +182,19 @@
                     Locations <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-locations"></i>
                 </button>
                 <div id="mobile-locations" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="locations.html#calgary" class="block py-2 hover:text-gold">Calgary</a>
-                    <a href="locations.html#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
-                    <a href="locations.html#toronto" class="block py-2 hover:text-gold">Toronto</a>
+                    <a href="/locations#calgary" class="block py-2 hover:text-gold">Calgary</a>
+                    <a href="/locations#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
+                    <a href="/locations#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
+                    <a href="/locations#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
+                    <a href="/locations#toronto" class="block py-2 hover:text-gold">Toronto</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="text-2xl font-medium text-gold transition-colors">Blog</a>
-            <a href="faq.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
-            <a href="contact.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
+            <a href="/blog" class="text-2xl font-medium text-gold transition-colors">Blog</a>
+            <a href="/faq" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
+            <a href="/contact" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
             
-            <a href="book-appointment.html" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
+            <a href="/book-appointment" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
                 Book Appointment
             </a>
         </div>
@@ -171,53 +203,53 @@
     <!-- Navigation -->
     <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between px-6 py-3 md:px-8 w-[90%] max-w-[1400px] bg-white/30 backdrop-blur-2xl border border-white/40 shadow-glass rounded-2xl transition-all duration-300 hover:bg-white/40">
         <div class="flex items-center gap-4 shrink-0">
-            <a href="index.html" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
+            <a href="/" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
                 <span class="text-base font-bold tracking-normal uppercase leading-none">Muzaffar Sultan</span>
                 <span class="text-[9px] font-bold tracking-wider uppercase leading-none mt-0.5">Financial Services</span>
             </a>
         </div>
 
         <div class="hidden xl:flex items-center gap-8 text-[14px] font-medium text-[#4a4a4a]">
-            <a href="index.html" class="hover:text-gold transition-colors">Home</a>
-            <a href="about.html" class="hover:text-gold transition-colors">About</a>
+            <a href="/" class="hover:text-gold transition-colors">Home</a>
+            <a href="/about" class="hover:text-gold transition-colors">About</a>
             
             <div class="relative group py-3">
-                <a href="wealth-management.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+                <a href="/wealth-management" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                     Resources
                     <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
                 </a>
                 <div class="dropdown-content absolute top-full mt-0 left-0 w-64 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                    <a href="wealth-management.html#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="text-gold font-bold transition-colors">Blog</a>
-            <a href="faq.html" class="hover:text-gold transition-colors">FAQ</a>
+            <a href="/blog" class="text-gold font-bold transition-colors">Blog</a>
+            <a href="/faq" class="hover:text-gold transition-colors">FAQ</a>
 
             <div class="relative group py-3">
-                <a href="locations.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+                <a href="/locations" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                     Locations
                     <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
                 </a>
                 <div class="dropdown-content absolute top-full mt-0 left-0 w-56 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                    <a href="locations.html#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
-                    <a href="locations.html#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
-                    <a href="locations.html#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
+                    <a href="/locations#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
+                    <a href="/locations#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
+                    <a href="/locations#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
+                    <a href="/locations#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
+                    <a href="/locations#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
                 </div>
             </div>
 
-            <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+            <a href="/contact" class="hover:text-gold transition-colors">Contact</a>
         </div>
 
         <div class="flex items-center gap-4">
-            <a href="book-appointment.html" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
+            <a href="/book-appointment" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
                 Book Appointment
             </a>
 
@@ -232,6 +264,7 @@
         <div class="absolute inset-0 z-0">
             <img src="images/bg-hero.jpg" class="w-full h-full object-cover" alt="Blog page hero background">
             <div class="absolute inset-0 bg-white/25 backdrop-blur-[2px]"></div>
+            <div class="hero-gradient-overlay"></div>
             <div class="absolute inset-0 hero-fade"></div>
         </div>
         <!-- Added ID for animation targeting -->
@@ -244,17 +277,18 @@
     <!-- Main Content -->
     <!-- Added ID for animation targeting -->
     <main id="blog-main-content" class="relative z-10 py-16 px-4 md:px-8 max-w-[1200px] mx-auto">
+        <!-- Article index: 22 posts total — featured (myths) + 21 grid cards. Matches every blog-*.html file in the site root. -->
         
         <!-- Featured Post (Card Style) -->
-        <a href="blog-how-much-life-insurance.html" class="block glass-card rounded-3xl overflow-hidden mb-16 group cursor-pointer hover:shadow-lg transition-all duration-300">
+        <a href="/blog-life-insurance-myths" class="block glass-card rounded-3xl overflow-hidden mb-16 group cursor-pointer hover:shadow-lg transition-all duration-300">
         <div class="grid md:grid-cols-2">
             <div class="h-64 md:h-96 overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Family planning finances in Calgary">
+                <img src="https://images.unsplash.com/photo-1523287562758-66c7fc58967f?auto=format&fit=crop&q=80&w=1600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Life insurance planning checklist">
             </div>
             <div class="p-8 md:p-12 flex flex-col justify-center">
-                <span class="text-gold font-bold uppercase tracking-wider text-xs mb-3">Featured Insight • Jan 25, 2026</span>
-                <h2 class="text-3xl font-bold text-gray-900 mb-4 group-hover:text-gold transition-colors">How Much Life Insurance Do I Need?</h2>
-                <p class="text-gray-600 mb-6">Stop guessing. We break down the "10x Income Rule" and help you calculate exactly what coverage your family needs to stay secure in today's economy.</p>
+                <span class="text-gold font-bold uppercase tracking-wider text-xs mb-3">Featured Insight • Mar 18, 2026</span>
+                <h2 class="text-3xl font-bold text-gray-900 mb-4 group-hover:text-gold transition-colors">5 Life Insurance Myths That Could Leave Your Family Unprotected</h2>
+                <p class="text-gray-600 mb-6">If you believe any of these, you’re probably underinsured. Direct myth-busting on what keeps Canadians from getting the coverage they need.</p>
                 <div class="flex items-center gap-2 text-gold font-bold text-sm">Read Article <i class="fa-solid fa-arrow-right"></i></div>
             </div>
             </div>
@@ -262,7 +296,151 @@
 
         <!-- Grid of Cards (The "Multiple Tab" Look) -->
         <div class="grid md:grid-cols-3 gap-8">
-            <a href="blog-applying-for-life-insurance.html" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+            <a href="/blog-term-vs-whole-life" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Paperwork and planning">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Life Insurance</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Term vs. Whole Life: Stop Guessing</h3>
+                    <p class="text-gray-600 text-sm mb-4">A direct comparison of cost and use-cases so you can choose the right policy without overpaying.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-employer-life-insurance" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Team meeting">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Life Insurance</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Employer Coverage Isn’t Enough</h3>
+                    <p class="text-gray-600 text-sm mb-4">Work coverage is a perk. Here’s what it misses—and how to top up properly.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-life-insurance-after-divorce" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Documents and pen">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Family Planning</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Life Insurance After Divorce</h3>
+                    <p class="text-gray-600 text-sm mb-4">A clean checklist: beneficiaries, trustees, and coverage that protects your kids.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-critical-illness-insurance" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Healthcare and recovery planning">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Insurance Planning</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Critical Illness: The Living Benefit</h3>
+                    <p class="text-gray-600 text-sm mb-4">Life insurance pays when you die. Critical illness pays when you’re alive and need options.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-life-insurance-business-owners" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Business meeting">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Insurance Planning</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">What Happens to Your Business If You Die?</h3>
+                    <p class="text-gray-600 text-sm mb-4">Key person, buy-sell, debt, liquidity—what business insurance is actually for.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-canada-underinsured-gap" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Canadian dollars">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Life Insurance</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Canada’s Underinsurance Gap</h3>
+                    <p class="text-gray-600 text-sm mb-4">Why so many families are exposed—and how to calculate a realistic number.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-life-insurance-blended-families" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Family">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Family Planning</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Blended Families: Protect Everyone</h3>
+                    <p class="text-gray-600 text-sm mb-4">A beneficiary strategy that supports your spouse and still protects your children.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-how-much-life-insurance" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Family planning finances">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Financial Insights</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">How Much Life Insurance Do I Need?</h3>
+                    <p class="text-gray-600 text-sm mb-4">The “10x Income Rule” and how to calculate coverage for your family in today’s economy.</p>
+                    <span class="text-xs text-gray-400">Jan 25, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-when-to-review-life-insurance" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1523958203904-cdcb402031fd?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Calendar and planning">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Financial Planning</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">When to Review Your Policy</h3>
+                    <p class="text-gray-600 text-sm mb-4">7 life events that should trigger a review—plus what to check.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-mortgage-insurance-vs-term" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="House keys">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Real Estate</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Mortgage Insurance vs Term</h3>
+                    <p class="text-gray-600 text-sm mb-4">Who gets paid, what’s covered, and what actually protects your family.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-life-insurance-stay-at-home-parents" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Parent and child">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Family Planning</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Stay-at-Home Parents Need Coverage</h3>
+                    <p class="text-gray-600 text-sm mb-4">Replacing childcare and stability has a real monthly cost.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-life-insurance-after-50" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Professional planning and life insurance after 50">
+                </div>
+                <div class="p-6">
+                    <span class="text-gold font-bold text-xs uppercase mb-2 block">Life Insurance</span>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Life Insurance After 50</h3>
+                    <p class="text-gray-600 text-sm mb-4">It’s not too late—but the strategy changes. Here’s how to prioritize.</p>
+                    <span class="text-xs text-gray-400">Mar 18, 2026</span>
+                </div>
+            </a>
+
+            <a href="/blog-applying-for-life-insurance" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Woman applying for insurance on laptop">
                 </div>
@@ -274,7 +452,7 @@
                 </div>
             </a>
 
-            <a href="blog-life-insurance-for-baby.html" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+            <a href="/blog-life-insurance-for-baby" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Father and baby">
                 </div>
@@ -286,7 +464,7 @@
                 </div>
             </a>
 
-            <a href="blog-life-insurance-in-20s.html" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
+            <a href="/blog-life-insurance-in-20s" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Man in city">
                 </div>
@@ -299,7 +477,7 @@
             </a>
             
             <!-- Article 1 -->
-            <article class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300">
+            <a href="/blog-regulatory-changes-2025" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Industry">
                 </div>
@@ -309,10 +487,10 @@
                     <p class="text-gray-600 text-sm mb-4">New stress test requirements are changing the landscape for first-time buyers.</p>
                     <span class="text-xs text-gray-400">Oct 15, 2025</span>
                 </div>
-            </article>
+            </a>
 
             <!-- Article 2 -->
-            <article class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300">
+            <a href="/blog-dividends-vs-salary" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Finance">
                 </div>
@@ -322,12 +500,12 @@
                     <p class="text-gray-600 text-sm mb-4">A deep dive into the tax implications of how business owners pay themselves.</p>
                     <span class="text-xs text-gray-400">Oct 08, 2025</span>
                 </div>
-            </article>
+            </a>
 
             <!-- Article 3 -->
-            <article class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300">
+            <a href="/blog-q3-market-review" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
-                    <img src="images/market.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Financial markets background">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Financial markets background">
                 </div>
                 <div class="p-6">
                     <span class="text-gold font-bold text-xs uppercase mb-2 block">Markets</span>
@@ -335,10 +513,10 @@
                     <p class="text-gray-600 text-sm mb-4">Despite global headwinds, North American markets showed surprising resilience.</p>
                     <span class="text-xs text-gray-400">Oct 01, 2025</span>
                 </div>
-            </article>
+            </a>
 
              <!-- Article 4 -->
-             <article class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300">
+             <a href="/blog-legacy-planning" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Strategy">
                 </div>
@@ -346,12 +524,12 @@
                     <span class="text-gold font-bold text-xs uppercase mb-2 block">Strategy</span>
                     <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Legacy Planning</h3>
                     <p class="text-gray-600 text-sm mb-4">Structuring trusts and insurance to ensure your wealth transfers seamlessly.</p>
-                    <span class="text-xs text-gray-400">Sep 24, 2025</span>
+                    <span class="text-xs text-gray-400">Sep 20, 2025</span>
                 </div>
-            </article>
+            </a>
 
             <!-- Article 5 -->
-            <article class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300">
+            <a href="/blog-mortgage-renewal-tips" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Real Estate">
                 </div>
@@ -359,22 +537,22 @@
                     <span class="text-gold font-bold text-xs uppercase mb-2 block">Real Estate</span>
                     <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Mortgage Renewal Tips</h3>
                     <p class="text-gray-600 text-sm mb-4">Locking in at the right time is crucial. Here is what you need to know.</p>
-                    <span class="text-xs text-gray-400">Sep 18, 2025</span>
+                    <span class="text-xs text-gray-400">Sep 15, 2025</span>
                 </div>
-            </article>
+            </a>
 
              <!-- Article 6 -->
-             <article class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300">
+             <a href="/blog-year-end-tax-prep" class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:-translate-y-2 transition-transform duration-300 block">
                 <div class="h-48 overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2664&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Tax">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2664&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Tax">
                 </div>
                 <div class="p-6">
                     <span class="text-gold font-bold text-xs uppercase mb-2 block">Tax</span>
                     <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors">Year-End Tax Prep</h3>
                     <p class="text-gray-600 text-sm mb-4">Essential checklist for maximizing your returns before the fiscal year closes.</p>
-                    <span class="text-xs text-gray-400">Sep 10, 2025</span>
+                    <span class="text-xs text-gray-400">Nov 01, 2025</span>
                 </div>
-            </article>
+            </a>
 
         </div>
     </main>
@@ -507,13 +685,13 @@
                     
                     <!-- Social Media -->
                     <div class="flex gap-4">
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.facebook.com/MuzaffarSFinancial" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Facebook">
                             <i class="fab fa-facebook"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.linkedin.com/company/muzaffar-sultan-eau-claire-partners/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.instagram.com/muzaffarseauclairepartner/" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </div>
@@ -523,13 +701,13 @@
                 <div>
                     <h3 class="text-xl font-bold mb-6 text-gold">Links</h3>
                     <ul class="space-y-3">
-                        <li><a href="index.html" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
-                        <li><a href="about.html" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
-                        <li><a href="wealth-management.html" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
-                        <li><a href="faq.html" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
-                        <li><a href="locations.html" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
-                        <li><a href="blog.html" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
-                        <li><a href="contact.html" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
+                        <li><a href="/" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="/about" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
+                        <li><a href="/wealth-management" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="/faq" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
+                        <li><a href="/locations" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
+                        <li><a href="/blog" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
+                        <li><a href="/contact" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
                     </ul>
                 </div>
 
@@ -547,7 +725,7 @@
                         </li>    
                         <li class="flex items-center gap-3">
                             <i class="fas fa-envelope text-gold"></i>
-                            <a href="mailto:contact@muzaffarsultan.com" class="text-gray-100 hover:text-gold transition-colors text-sm">contact@muzaffarsultan.com</a>
+                            <a href="mailto:muzaffar.sultan@eauclairepartners.com" class="text-gray-100 hover:text-gold transition-colors text-sm">muzaffar.sultan@eauclairepartners.com</a>
                         </li>
                     </ul>
                 </div>
@@ -559,7 +737,7 @@
                 <p class="text-sm text-gray-300">
                     Copyright © 2025 Muzaffar Sultan. Powered By <a href="https://ronaldwopara.github.io/empower-agency/" target="_blank" class="text-gold hover:underline">Empower New Ideas</a>
                 </p>
-                <a href="privacy-policy.html" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
+                <a href="/privacy-policy" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
             </div>
         </div>
     </footer>

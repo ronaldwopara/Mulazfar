@@ -1,4 +1,19 @@
 User-agent: *
 Allow: /
 
+# Disallow admin and private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*?*
+
+# Allow important resources
+Allow: /images/
+Allow: /css/
+Allow: /js/
+
+# Sitemap location
 Sitemap: https://muzaffarsultan.ca/sitemap.xml
+
+# Crawl delay (optional, helps with server load)
+Crawl-delay: 1

@@ -10,6 +10,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Theme Color for Browser UI (Android Chrome, iOS Safari) -->
+    <meta name="theme-color" content="#DCC498">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-capable" content="yes">
     <title>Life Insurance Canada | Private Broker Quotes & Expert Advice</title>
     <meta name="description" content="Protect your family with the right life insurance. Get tax-free coverage & personalized quotes from an independent Canadian broker. Compare rates in under 2 minutes.">
     <meta name="keywords" content="life insurance canada, independent insurance broker, term vs permanent life insurance, tax-free death benefit canada, life insurance quotes 2026">
@@ -19,7 +23,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:image" content="https://muzaffarsultan.ca/images/og-image.jpg">
     <meta property="og:url" content="https://muzaffarsultan.ca/life_insurance.html">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="https://muzaffarsultan.ca/life_insurance.html">
+    <link rel="canonical" href="https://muzaffarsultan.ca/life-insurance">
     <link rel="icon" href="images/favicon.ico">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-KHL7SQKH"></script>
@@ -117,6 +121,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        /* Reset default margins and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #DCC498; /* Light gold/beige to match brand, prevents white flash */
+        }
+        
         body { 
             font-family: 'Inter', sans-serif; 
             -webkit-font-smoothing: antialiased; 
@@ -125,6 +144,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
         
         .hero-fade { background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.8) 80%, rgba(255,255,255,1) 100%); }
+        
+        /* Gradient transition overlay for hero section only */
+        .hero-gradient-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(to bottom, #F5F3F0 0%, #E8E0D4 30%, rgba(255, 255, 255, 0) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
         
         /* Navigation Styles */
         .group { display: inline-block; }
@@ -426,20 +457,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </button>
 
         <div class="flex flex-col items-center gap-6 w-full pb-10">
-            <a href="index.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
-            <a href="about.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
+            <a href="/" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Home</a>
+            <a href="/about" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">About</a>
 
             <div class="w-full flex flex-col items-center">
                 <button class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors flex items-center gap-2" onclick="toggleMobileSubmenu('mobile-resources')">
                     Resources <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-resources"></i>
                 </button>
                 <div id="mobile-resources" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="wealth-management.html#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block py-2 hover:text-gold">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block py-2 hover:text-gold">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block py-2 hover:text-gold">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block py-2 hover:text-gold">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block py-2 hover:text-gold">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block py-2 hover:text-gold">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block py-2 hover:text-gold">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block py-2 hover:text-gold">Mortgages</a>
                 </div>
             </div>
 
@@ -448,19 +479,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     Locations <i class="fa-solid fa-chevron-down text-sm transition-transform" id="arrow-mobile-locations"></i>
                 </button>
                 <div id="mobile-locations" class="mobile-submenu flex flex-col items-center gap-3 mt-2 text-lg text-gray-600 bg-gray-50/50 w-full py-0">
-                    <a href="locations.html#calgary" class="block py-2 hover:text-gold">Calgary</a>
-                    <a href="locations.html#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
-                    <a href="locations.html#toronto" class="block py-2 hover:text-gold">Toronto</a>
+                    <a href="/locations#calgary" class="block py-2 hover:text-gold">Calgary</a>
+                    <a href="/locations#edmonton" class="block py-2 hover:text-gold">Edmonton</a>
+                    <a href="/locations#ottawa" class="block py-2 hover:text-gold">Ottawa</a>
+                    <a href="/locations#vancouver" class="block py-2 hover:text-gold">Vancouver</a>
+                    <a href="/locations#toronto" class="block py-2 hover:text-gold">Toronto</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Blog</a>
-            <a href="faq.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
-            <a href="contact.html" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
+            <a href="/blog" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Blog</a>
+            <a href="/faq" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">FAQ</a>
+            <a href="/contact" class="text-2xl font-medium text-gray-800 hover:text-gold transition-colors">Contact</a>
 
-            <a href="book-appointment.html" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
+            <a href="/book-appointment" class="mt-4 btn-navbar px-8 py-3 rounded-full text-lg font-bold shadow-glass-gold">
                 Book Appointment
             </a>
         </div>
@@ -469,53 +500,53 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- Navigation -->
     <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between px-6 py-3 md:px-8 w-[90%] max-w-[1400px] bg-white/30 backdrop-blur-2xl border border-white/40 shadow-glass rounded-2xl transition-all duration-300 hover:bg-white/40">
         <div class="flex items-center gap-4 shrink-0">
-            <a href="index.html" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
+            <a href="/" class="border-[1.5px] border-gold py-1 px-2 flex flex-col items-center text-center z-50 text-gold mix-blend-multiply cursor-pointer">
                 <span class="text-base font-bold tracking-normal uppercase leading-none">Muzaffar Sultan</span>
                 <span class="text-[9px] font-bold tracking-wider uppercase leading-none mt-0.5">Financial Services</span>
             </a>
         </div>
 
         <div class="hidden xl:flex items-center gap-8 text-[14px] font-medium text-[#4a4a4a]">
-            <a href="index.html" class="text-gold font-bold transition-colors">Home</a>
-            <a href="about.html" class="hover:text-gold transition-colors">About</a>
+            <a href="/" class="text-gold font-bold transition-colors">Home</a>
+            <a href="/about" class="hover:text-gold transition-colors">About</a>
 
             <div class="relative group py-3">
-                <a href="wealth-management.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+                <a href="/wealth-management" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                     Resources
                     <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
                 </a>
                 <div class="dropdown-content absolute top-full mt-0 left-0 w-64 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                    <a href="wealth-management.html#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
-                    <a href="wealth-management.html#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
-                    <a href="wealth-management.html#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
-                    <a href="wealth-management.html#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
-                    <a href="wealth-management.html#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
-                    <a href="wealth-management.html#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
+                    <a href="/wealth-management#wealth" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Wealth Management</a>
+                    <a href="/wealth-management#planning" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Planning</a>
+                    <a href="/wealth-management#consultancy" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Financial Consultancy</a>
+                    <a href="/wealth-management#insurance" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Insurance Planning</a>
+                    <a href="/wealth-management#debt" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Debt Management</a>
+                    <a href="/wealth-management#mortgages" class="block w-full text-left px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md transition-colors">Mortgages</a>
                 </div>
             </div>
 
-            <a href="blog.html" class="hover:text-gold transition-colors">Blog</a>
-            <a href="faq.html" class="hover:text-gold transition-colors">FAQ</a>
+            <a href="/blog" class="hover:text-gold transition-colors">Blog</a>
+            <a href="/faq" class="hover:text-gold transition-colors">FAQ</a>
 
             <div class="relative group py-3">
-                <a href="locations.html" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
+                <a href="/locations" class="flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
                     Locations
                     <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
                 </a>
                 <div class="dropdown-content absolute top-full mt-0 left-0 w-56 bg-white/95 backdrop-blur-xl shadow-glass rounded-xl p-2 border border-white/50">
-                    <a href="locations.html#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
-                    <a href="locations.html#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
-                    <a href="locations.html#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
-                    <a href="locations.html#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
-                    <a href="locations.html#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
+                    <a href="/locations#calgary" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Calgary</a>
+                    <a href="/locations#edmonton" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Edmonton</a>
+                    <a href="/locations#ottawa" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Ottawa</a>
+                    <a href="/locations#vancouver" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Vancouver</a>
+                    <a href="/locations#toronto" class="block px-4 py-2 text-sm text-gray-800 font-medium hover:bg-gray-50 hover:text-gold rounded-md uppercase tracking-wide transition-colors">Toronto</a>
                 </div>
             </div>
 
-            <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+            <a href="/contact" class="hover:text-gold transition-colors">Contact</a>
         </div>
 
         <div class="flex items-center gap-4">
-            <a href="book-appointment.html" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
+            <a href="/book-appointment" class="hidden sm:inline-block btn-navbar px-5 py-2 rounded-full text-[13px] font-bold shadow-sm whitespace-nowrap">
                 Book Appointment
             </a>
 
@@ -533,6 +564,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <img src="images/bg-hero.jpg" alt="Life insurance planning background" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2574&auto=format&fit=crop'">
             </div>
             <div class="absolute inset-0 bg-white/50 backdrop-blur-[2px]"></div>
+            <div class="hero-gradient-overlay"></div>
+            <div class="hero-gradient-overlay"></div>
             <div class="absolute inset-0 hero-fade"></div>
         </div>
         <div id="life-hero-content" class="relative z-20 text-center max-w-4xl px-4 mt-16">
@@ -559,10 +592,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
          <div id="scroll-mask" class="hidden absolute right-2 top-2 bottom-2 w-8 bg-gradient-to-l from-white/90 to-transparent z-40 pointer-events-none"></div>
 
          <nav class="flex flex-nowrap justify-center overflow-x-auto no-scrollbar gap-2 px-1 relative z-30" id="service-tabs">
-             <button onclick="switchTab('overview')" class="service-tab active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap border border-transparent shrink-0">Overview</button>
-             <button onclick="switchTab('term-life')" class="service-tab px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 transition-all whitespace-nowrap border border-transparent shrink-0">Term Life</button>
-             <button onclick="switchTab('permanent-life')" class="service-tab px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 transition-all whitespace-nowrap border border-transparent shrink-0">Permanent Life</button>
-                    <button onclick="switchTab('quotes')" class="service-tab px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 transition-all whitespace-nowrap border border-transparent shrink-0">
+             <button type="button" data-tab="overview" onclick="switchTab('overview')" class="service-tab active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all whitespace-nowrap border border-transparent shrink-0">Overview</button>
+             <button type="button" data-tab="term-life" onclick="switchTab('term-life')" class="service-tab px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 transition-all whitespace-nowrap border border-transparent shrink-0">Term Life</button>
+             <button type="button" data-tab="permanent-life" onclick="switchTab('permanent-life')" class="service-tab px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 transition-all whitespace-nowrap border border-transparent shrink-0">Permanent Life</button>
+                    <button type="button" data-tab="quotes" onclick="switchTab('quotes')" class="service-tab px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 transition-all whitespace-nowrap border border-transparent shrink-0">
                         <i class="fas fa-calculator mr-1"></i> Get Quotes
                     </button>
          </nav>
@@ -1397,7 +1430,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="flex items-start gap-3 mb-4">
                                     <input type="checkbox" id="consent" name="consent" class="mt-1 rounded border-gray-300 text-gold focus:ring-gold" required>
                                     <label for="consent" class="text-sm text-gray-600">
-                                        I consent to being contacted about life insurance options and agree to the <a href="privacy-policy.html" class="text-gold hover:underline">Privacy Policy</a>. I understand this is a quote request, not an application, and I am under no obligation to purchase.
+                                        I consent to being contacted about life insurance options and agree to the <a href="/privacy-policy" class="text-gold hover:underline">Privacy Policy</a>. I understand this is a quote request, not an application, and I am under no obligation to purchase.
                                     </label>
                                 </div>
                                 <div class="flex items-start gap-3 mb-6">
@@ -1500,7 +1533,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <span class="inline-block bg-gold text-white text-[11px] font-bold px-3 py-1.5 rounded uppercase tracking-wide mb-4 w-fit">Life Insurance</span>
                         <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors leading-tight">Applying For Life Insurance: Why You Should Be An Open Book</h3>
                         <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">Some of the questions in your life insurance application might surprise you. Let's find out what they are and why they're necessary.</p>
-                        <a href="blog-applying-for-life-insurance.html" class="inline-flex items-center text-gold font-bold hover:text-gold-hover mt-auto text-sm tracking-wide group/link">
+                        <a href="/blog-applying-for-life-insurance" class="inline-flex items-center text-gold font-bold hover:text-gold-hover mt-auto text-sm tracking-wide group/link">
                             Read more <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover/link:translate-x-1"></i>
                         </a>
                     </div>
@@ -1514,7 +1547,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <span class="inline-block bg-gold text-white text-[11px] font-bold px-3 py-1.5 rounded uppercase tracking-wide mb-4 w-fit">Life Insurance</span>
                         <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors leading-tight">Life Insurance for a New Baby? Why It Makes Sense.</h3>
                         <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">Purchasing life insurance for your newborn can be a wise investment as you plan for their long-term financial health.</p>
-                        <a href="blog-life-insurance-for-baby.html" class="inline-flex items-center text-gold font-bold hover:text-gold-hover mt-auto text-sm tracking-wide group/link">
+                        <a href="/blog-life-insurance-for-baby" class="inline-flex items-center text-gold font-bold hover:text-gold-hover mt-auto text-sm tracking-wide group/link">
                             Read more <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover/link:translate-x-1"></i>
                         </a>
                     </div>
@@ -1528,7 +1561,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <span class="inline-block bg-gold text-white text-[11px] font-bold px-3 py-1.5 rounded uppercase tracking-wide mb-4 w-fit">Life Insurance</span>
                         <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-gold transition-colors leading-tight">Should I Buy Life Insurance in My 20s or 30s?</h3>
                         <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">Why buying term and permanent life insurance in your 20s and 30s can help you protect your financial future.</p>
-                        <a href="blog-life-insurance-in-20s.html" class="inline-flex items-center text-gold font-bold hover:text-gold-hover mt-auto text-sm tracking-wide group/link">
+                        <a href="/blog-life-insurance-in-20s" class="inline-flex items-center text-gold font-bold hover:text-gold-hover mt-auto text-sm tracking-wide group/link">
                             Read more <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover/link:translate-x-1"></i>
                         </a>
                     </div>
@@ -1650,13 +1683,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                     <!-- Social Media -->
                     <div class="flex gap-4">
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.facebook.com/MuzaffarSFinancial" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Facebook">
                             <i class="fab fa-facebook"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.linkedin.com/company/muzaffar-sultan-eau-claire-partners/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
-                        <a href="#" class="text-gold hover:text-white text-2xl transition-colors">
+                        <a href="https://www.instagram.com/muzaffarseauclairepartner/" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-white text-2xl transition-colors" aria-label="Instagram">
                             <i class="fab fa-instagram"></i>
                         </a>
                     </div>
@@ -1666,14 +1699,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div>
                     <h3 class="text-xl font-bold mb-6 text-gold">Links</h3>
                     <ul class="space-y-3">
-                        <li><a href="index.html" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
-                        <li><a href="about.html" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
-                        <li><a href="wealth-management.html" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
-                        <li><a href="life_insurance.html" class="text-gray-100 hover:text-gold transition-colors">Life Insurance</a></li>
-                        <li><a href="faq.html" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
-                        <li><a href="locations.html" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
-                        <li><a href="blog.html" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
-                        <li><a href="contact.html" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
+                        <li><a href="/" class="text-gray-100 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="/about" class="text-gray-100 hover:text-gold transition-colors">About</a></li>
+                        <li><a href="/wealth-management" class="text-gray-100 hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="/faq" class="text-gray-100 hover:text-gold transition-colors">FAQ</a></li>
+                        <li><a href="/locations" class="text-gray-100 hover:text-gold transition-colors">Locations</a></li>
+                        <li><a href="/blog" class="text-gray-100 hover:text-gold transition-colors">Blog</a></li>
+                        <li><a href="/contact" class="text-gray-100 hover:text-gold transition-colors">Contact</a></li>
                     </ul>
                 </div>
 
@@ -1691,7 +1723,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </li>
                         <li class="flex items-center gap-3">
                             <i class="fas fa-envelope text-gold"></i>
-                            <a href="mailto:contact@muzaffarsultan.com" class="text-gray-100 hover:text-gold transition-colors text-sm">contact@muzaffarsultan.com</a>
+                            <a href="mailto:muzaffar.sultan@eauclairepartners.com" class="text-gray-100 hover:text-gold transition-colors text-sm">muzaffar.sultan@eauclairepartners.com</a>
                         </li>
                     </ul>
                 </div>
@@ -1703,7 +1735,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p class="text-sm text-gray-300">
                     Copyright © 2025 Muzaffar Sultan. Powered By <a href="https://ronaldwopara.github.io/empower-agency/" target="_blank" class="text-gold hover:underline">Empower New Ideas</a>
                 </p>
-                <a href="privacy-policy.html" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
+                <a href="/privacy-policy" class="text-sm text-gray-300 hover:text-gold transition-colors">Privacy Policy</a>
             </div>
         </div>
     </footer>
@@ -1711,6 +1743,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
 
     <script>
+        // Tab id from URL hash: supports #term-life and legacy links #term-life-content (same for other tabs)
+        function normalizeLifeInsuranceTabId(raw) {
+            if (!raw) return '';
+            var id = decodeURIComponent(raw).replace(/^#/, '');
+            if (id.endsWith('-content')) id = id.slice(0, -('-content'.length));
+            return id;
+        }
+
         // Tab Switching Logic
         function switchTab(tabId) {
             // Hide all content
@@ -1718,7 +1758,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             contents.forEach(content => content.classList.remove('active'));
 
             // Deactivate all tabs
-            const tabs = document.querySelectorAll('.service-tab');
+            const tabs = document.querySelectorAll('#service-tabs .service-tab');
             tabs.forEach(tab => tab.classList.remove('active', 'bg-[#B8860B]', 'text-white'));
             
             // Add default styling back to inactive tabs
@@ -1730,14 +1770,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 selectedContent.classList.add('active');
             }
 
-            // Activate selected tab (button)
-            const activeTabs = document.querySelectorAll(`button[onclick*="'${tabId}'"]`);
-            activeTabs.forEach(tab => {
-                if(tab.classList.contains('service-tab')) {
-                    tab.classList.add('active');
-                    tab.classList.remove('text-gray-600');
-                }
-            });
+            // Activate selected tab (data-tab is reliable; onclick attribute selectors can fail in edge cases)
+            const selectedTab = document.querySelector('#service-tabs .service-tab[data-tab="' + tabId + '"]');
+            if (selectedTab) {
+                selectedTab.classList.add('active');
+                selectedTab.classList.remove('text-gray-600');
+            }
             
             // Initialize quote calculator if switching to quotes tab
             if (tabId === 'quotes' && typeof updateQuote === 'function') {
@@ -1790,7 +1828,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         }
         
         window.addEventListener('load', () => {
-            const hash = window.location.hash.replace('#', '');
+            const hash = normalizeLifeInsuranceTabId(window.location.hash);
             if (hash) {
                 switchTab(hash);
             } else {
@@ -1804,6 +1842,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 }
             }
             checkScroll(); // Check scroll indicator on load
+
+            // Same-page hash links (e.g. from footer) / browser back-forward
+            window.addEventListener('hashchange', function () {
+                var h = normalizeLifeInsuranceTabId(window.location.hash);
+                if (h) switchTab(h);
+            });
 
             // Page Load Animation
             const heroContent = document.getElementById('life-hero-content');

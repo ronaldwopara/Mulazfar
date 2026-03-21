@@ -1,95 +1,208 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <!-- Main Pages -->
   <url>
-    <loc>https://muzaffarsultan.ca/index.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/about.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/about</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/contact.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/contact</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/book-appointment.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/book-appointment</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <!-- Services Pages -->
   <url>
-    <loc>https://muzaffarsultan.ca/wealth-management.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/wealth-management</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/life_insurance.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/life-insurance</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <!-- Information Pages -->
   <url>
-    <loc>https://muzaffarsultan.ca/locations.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/locations</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/faq.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/faq</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <!-- Blog Pages -->
   <url>
-    <loc>https://muzaffarsultan.ca/blog.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/blog</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/blog-how-much-life-insurance.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/blog-applying-for-life-insurance</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/blog-life-insurance-in-20s.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/blog-dividends-vs-salary</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/blog-life-insurance-for-baby.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/blog-how-much-life-insurance</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://muzaffarsultan.ca/blog-applying-for-life-insurance.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/blog-legacy-planning</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-for-baby</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-in-20s</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-mortgage-renewal-tips</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-q3-market-review</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-regulatory-changes-2025</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-year-end-tax-prep</loc>
+    <lastmod>2026-02-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- New Life Insurance Posts (2026) -->
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-term-vs-whole-life</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-employer-life-insurance</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-after-divorce</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-critical-illness-insurance</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-business-owners</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-canada-underinsured-gap</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-blended-families</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-myths</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-when-to-review-life-insurance</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-mortgage-insurance-vs-term</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-stay-at-home-parents</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://muzaffarsultan.ca/blog-life-insurance-after-50</loc>
+    <lastmod>2026-03-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <!-- Legal Pages -->
   <url>
-    <loc>https://muzaffarsultan.ca/privacy-policy.html</loc>
-    <lastmod>2025-01-25</lastmod>
+    <loc>https://muzaffarsultan.ca/privacy-policy</loc>
+    <lastmod>2026-02-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
